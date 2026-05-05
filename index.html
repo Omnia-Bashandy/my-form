@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro User Manager 🚀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+        <header>
+            <h1>User Management System</h1>
+            <p>Create, Read, and Delete Users in Real-time</p>
+        </header>
+
+        <!-- Form Section -->
+        <section class="form-section">
+            <form id="form">
+                <div class="input-grupe">
+                    <label for="name">Full name</label>
+                    <input id='name' type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="input-grupe">
+                    <label for="age">Your Age</label>
+                    <input id='age' type="number" placeholder="Enter your Age" required>
+                </div>
+                <button type="submit" id="ad-btn">Submit</button>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <!-- Display Section -->
+        <section class="display-section">
+            <div id="list" class="user-grid">
+
+            </div>
+        </section>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
